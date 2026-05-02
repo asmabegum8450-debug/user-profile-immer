@@ -1,0 +1,21 @@
+.container {
+  max-width: 400px;
+  margin: auto;
+  font-family: Arial;
+}
+
+input {
+  display: block;
+  margin-bottom: 10px;
+  width: 100%;
+  padding: 5px;
+}
+
+.toggle {
+  margin: 10px 0;
+}
+
+pre {
+  background: #f4f4f4;
+  padding: 10px;
+}
